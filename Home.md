@@ -298,3 +298,20 @@ class Cors
 >      App\Http\Middleware\ExampleMiddleware::class,
 >      App\Http\Middleware\Cors::class
 >  ]);
+
+ `Finalmente abrir en navegador para visualizar el api restful :`
+
+>  `GET    http://localhost:8080/www/apilumen/public/api/cargo`
+
+>  `GET    http://localhost:8080/www/apilumen/public/api/cargo/{id}`
+
+>  `POST   http://localhost:8080/www/apilumen/public/api/cargo`
+
+>  `PUT    http://localhost:8080/www/apilumen/public/api/cargo/{id]`
+
+>  `DELETE http://localhost:8080/www/apilumen/public/api/cargo/{id}`
+
+
+![](https://github.com/isisroman/github/blob/master/apirest.JPG)
+
+
